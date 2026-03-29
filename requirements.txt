@@ -1,0 +1,5 @@
+pyside6
+sqlmodel
+pytest
+python-dotenv
+reportlab

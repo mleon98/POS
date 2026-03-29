@@ -1,0 +1,22 @@
+========================================
+        MI EMPRESA GENÉRICA SPA         
+RUT:               77.777.777-7              
+     Av. Providencia 123, Santiago      
+Tel:             +56 9 0000 0000             
+========================================
+BOLETA EXENTA Nro: 15
+Fecha: 28/03/2026 01:38:37
+Cliente: Consumidor Final
+Cajero: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+10.0  | Agua Mineral 1L    | $    10.00
+----------------------------------------
+SUBTOTAL BRUTO               $    10.00
+----------------------------------------
+TOTAL A PAGAR:               $    10.00
+METODO DE PAGO:               Efectivo
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================

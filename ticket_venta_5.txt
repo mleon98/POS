@@ -1,0 +1,20 @@
+========================================
+          MINIMARKET IA POS             
+========================================
+Factura Electrónica Nro: 5
+Fecha: 2026-03-23 03:59:12
+Cliente: Consumidor Final
+Operador en Caja: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+1     | Refresco Cola 2L   | $     2.50
+----------------------------------------
+SUBTOTAL BRUTO               $     2.50
+IMPTO. IVA (19%)             $     0.47
+----------------------------------------
+TOTAL FINAL A PAGAR:         $     2.98
+METODO DE PAGO:               Efectivo
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================

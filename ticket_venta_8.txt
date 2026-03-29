@@ -1,0 +1,23 @@
+========================================
+        MI EMPRESA GENÉRICA SPA         
+RUT:               77.777.777-7              
+     Av. Providencia 123, Santiago      
+Tel:             +56 9 0000 0000             
+========================================
+COPIA HISTORICA | FACTURA ELECTRÓNICA Nro: 8
+Fecha: 23/03/2026 04:44:58
+Cliente: Consumidor Final
+Cajero: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+5.0   | Pasta Espagueti 50 | $     4.50
+----------------------------------------
+SUBTOTAL BRUTO               $     4.50
+IMPTO. IVA (19.0%)           $     0.86
+----------------------------------------
+TOTAL A PAGAR:               $     5.36
+METODO DE PAGO:               Efectivo
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================

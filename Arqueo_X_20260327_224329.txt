@@ -1,0 +1,12 @@
+======================================
+      === REPORT DE CAJA (ARQUEO PARCIAL X) ===
+======================================
+Fecha y Hora: 27/03/2026 22:43:29
+Operador en Turno: Super Admin (Administrador)
+--------------------------------------
+Ingresos en Efectivo:    $0.00
+Ingresos por Tarjeta:    $0.00
+Ingresos Transferencia:  $0.00
+--------------------------------------
+GRAN TOTAL RECAUDADO:    $0.00
+======================================

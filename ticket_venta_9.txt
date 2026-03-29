@@ -1,0 +1,23 @@
+========================================
+        MI EMPRESA GENÉRICA SPA         
+RUT:               77.777.777-7              
+     Av. Providencia 123, Santiago      
+Tel:             +56 9 0000 0000             
+========================================
+COPIA HISTORICA | FACTURA ELECTRÓNICA Nro: 9
+Fecha: 23/03/2026 04:49:56
+Cliente: Consumidor Final
+Cajero: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+10.0  | Refresco Cola 2L   | $    25.00
+----------------------------------------
+SUBTOTAL BRUTO               $    25.00
+IMPTO. IVA (19.0%)           $     4.75
+----------------------------------------
+TOTAL A PAGAR:               $    29.75
+METODO DE PAGO:               Efectivo
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================

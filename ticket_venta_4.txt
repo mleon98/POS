@@ -1,0 +1,17 @@
+========================================
+          MINIMARKET IA POS             
+========================================
+Boleta Exenta Nro: 4
+Fecha: 2026-03-23 03:58:38
+Cliente: Consumidor Final
+Operador en Caja: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+1     | Refresco Cola 2L   | $     2.50
+----------------------------------------
+TOTAL FINAL A PAGAR:         $     2.50
+METODO DE PAGO:               Efectivo
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================

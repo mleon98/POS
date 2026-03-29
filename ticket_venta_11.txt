@@ -1,0 +1,24 @@
+========================================
+        MI EMPRESA GENÉRICA SPA         
+RUT:               77.777.777-7              
+     Av. Providencia 123, Santiago      
+Tel:             +56 9 0000 0000             
+========================================
+BOLETA AFECTA Nro: 11
+Fecha: 23/03/2026 16:12:22
+Cliente: Miguel A. Leon Scott
+RUT/DNI: 266405006
+Cajero: Super Admin
+----------------------------------------
+CANT  | PRODUCTO           |   SUBTOTAL
+----------------------------------------
+6.0   | Refresco Cola 2L   | $    15.00
+----------------------------------------
+SUBTOTAL BRUTO               $    15.00
+IMPTO. IVA (19.0%)           $     2.85
+----------------------------------------
+TOTAL A PAGAR:               $    17.85
+METODO DE PAGO:                Tarjeta
+========================================
+         ¡GRACIAS POR SU COMPRA!        
+========================================
